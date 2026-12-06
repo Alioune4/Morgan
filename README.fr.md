@@ -83,7 +83,7 @@ venv/bin/python src/main.py
 
 ### Avec GitHub Actions (recommandé)
 
-Pas besoin de garder une machine allumée : le workflow `.github/workflows/newsletter.yml` lance Morgan tous les jours à 8 h, heure de Paris.
+Pas besoin de garder une machine allumée : le workflow `.github/workflows/newsletter.yml` lance Morgan une fois par jour. GitHub démarre les tâches planifiées avec du retard, souvent plusieurs heures : la newsletter arrive donc chaque jour, mais pas à heure fixe.
 
 1. Forke le dépôt.
 2. Dans **Settings → Secrets and variables → Actions**, crée ces secrets, ou fais-le avec la CLI `gh` :

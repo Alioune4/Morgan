@@ -83,7 +83,7 @@ venv/bin/python src/main.py
 
 ### With GitHub Actions (recommended)
 
-No need to keep a machine running: the `.github/workflows/newsletter.yml` workflow runs Morgan every day at 8:00 Paris time.
+No need to keep a machine running: the `.github/workflows/newsletter.yml` workflow runs Morgan once a day. GitHub starts scheduled jobs late, often by several hours, so the newsletter arrives every day but not at a fixed time.
 
 1. Fork the repository.
 2. In **Settings → Secrets and variables → Actions**, create these secrets, or use the `gh` CLI:
